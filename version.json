@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "assetsManifest": "offline-assets.json",
+  "notes": "إصدار Offline-First: حفظ دائم للواجهة والمكتبات مع إبقاء SQLite وSupabase كما هما."
+}

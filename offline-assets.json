@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "shell": [
+    {
+      "path": "index.html",
+      "url": "./index.html",
+      "mime": "text/html"
+    },
+    {
+      "path": "manifest.json",
+      "url": "./manifest.json",
+      "mime": "application/manifest+json"
+    },
+    {
+      "path": "sw.js",
+      "url": "./sw.js",
+      "mime": "application/javascript"
+    }
+  ],
+  "external": [
+    {
+      "url": "https://cdn.tailwindcss.com",
+      "localPath": "vendor/tailwindcss.js",
+      "mime": "application/javascript",
+      "critical": true
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+      "localPath": "vendor/supabase-js.js",
+      "mime": "application/javascript",
+      "critical": true
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js",
+      "localPath": "vendor/sql-wasm.js",
+      "mime": "application/javascript",
+      "critical": true
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.wasm",
+      "localPath": "vendor/sql-wasm.wasm",
+      "mime": "application/wasm",
+      "critical": true
+    },
+    {
+      "url": "https://unpkg.com/lucide@latest",
+      "localPath": "vendor/lucide.js",
+      "mime": "application/javascript",
+      "critical": true
+    },
+    {
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
+      "localPath": "vendor/leaflet.css",
+      "mime": "text/css",
+      "critical": false
+    },
+    {
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
+      "localPath": "vendor/leaflet.js",
+      "mime": "application/javascript",
+      "critical": false
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js",
+      "localPath": "vendor/jspdf.umd.min.js",
+      "mime": "application/javascript",
+      "critical": false
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
+      "localPath": "vendor/html2canvas.min.js",
+      "mime": "application/javascript",
+      "critical": false
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js",
+      "localPath": "vendor/chart.umd.min.js",
+      "mime": "application/javascript",
+      "critical": false
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js",
+      "localPath": "vendor/xlsx.full.min.js",
+      "mime": "application/javascript",
+      "critical": false
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800&display=swap",
+      "localPath": "vendor/fonts.css",
+      "mime": "text/css",
+      "critical": false
+    }
+  ],
+  "bypassHosts": [
+    "orhvzssrkbaacsovczbk.supabase.co"
+  ]
+}

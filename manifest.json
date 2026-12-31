@@ -1,0 +1,13 @@
+{
+  "name": "Selsabil Delivery",
+  "short_name": "Selsabil",
+  "description": "تطبيق Selsabil Delivery للكتالوغ وطلبات البائعين (يعمل دون إنترنت)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a2e1a",
+  "theme_color": "#197841",
+  "lang": "ar",
+  "dir": "rtl"
+}
