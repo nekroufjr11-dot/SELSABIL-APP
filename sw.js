@@ -1,1 +1,0 @@
-<html><head><meta content="text/html; charset=UTF-8" http-equiv="content-type"><title>Gmail - خطأ في التنزيل</title></head><body>‏لأسباب أمنية، لا يسمح لك Gmail باستخدام هذا النوع من الملفات لأنه ينتهك سياسة Google للملفات القابلة للتنفيذ وسجلات الأرشيف.</body></html>
